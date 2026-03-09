@@ -9,18 +9,11 @@
         "rating": 4.8,
         "description": "The Eiffel Tower is Paris's most iconic landmark and one of the most recognizable structures on Earth, standing 330 meters tall on the Champ de Mars beside the Seine River. Designed and built by engineer Gustave Eiffel for the 1889 World's Fair, held to celebrate the centennial of the French Revolution, the tower was constructed in just over two years using over 18,000 pieces of iron. At the time of its completion, it was the tallest man-made structure in the world, a title it held for 41 years. Initially met with fierce criticism from Parisian artists and intellectuals who called it an eyesore, it quickly transformed into a beloved cultural symbol of France and an enduring emblem of romance and elegance. The tower has three levels accessible to visitors, offering restaurants, boutiques, and sweeping panoramic views of the city. Today it welcomes over 7 million visitors annually, making it the most visited paid monument in the world.",
         "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1jRTQihOxGMdUbKInIOon-s2kigQKU4Iapw&s",
-        "gallery": [
-            {
-                "img1": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGVpZmZlbCUyMHRvd2VyfGVufDB8fDB8fHww"
-            },
-            {
-                "img2": "https://images.unsplash.com/photo-1439393161192-32360eb753f1?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8ZWlmZmVsJTIwdG93ZXJ8ZW58MHx8MHx8fDA%3D"
-            },
-            {
-                "img3": "https://images.unsplash.com/photo-1566865035666-59a017dcd807?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGVpZmZlbHxlbnwwfHwwfHx8MA%3D%3D"
-            }
-        ],
-        "category": "popular"
+        "gallery": {
+            "img1": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGVpZmZlbCUyMHRvd2VyfGVufDB8fDB8fHww",
+            "img2": "https://images.unsplash.com/photo-1439393161192-32360eb753f1?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8ZWlmZmVsJTIwdG93ZXJ8ZW58MHx8MHx8fDA%3D",
+            "img3": "https://images.unsplash.com/photo-1566865035666-59a017dcd807?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGVpZmZlbHxlbnwwfHwwfHx8MA%3D%3D"
+        }
     },
     {
         "id": 2,
@@ -32,18 +25,11 @@
         "rating": 4.7,
         "description": "Stretching over 21,000 kilometers across mountains, deserts, and grasslands in northern China, the Great Wall is one of the greatest architectural and engineering feats in human history. Construction began as early as the 7th century BC when individual Chinese states built walls to protect their territories, and it was Emperor Qin Shi Huang who first ordered these sections connected into a unified barrier around 221 BC. The most well-preserved and visited sections were built during the Ming Dynasty (1368–1644), when the wall was reinforced with brick, watchtowers, and garrison stations to defend against Mongol invasions from the north. Hundreds of thousands of soldiers, peasants, and prisoners labored — and many died — during its construction, with many buried within the wall itself. Beyond its military purpose, the wall served as a means of border control, toll collection, and communication via smoke signals. Declared a UNESCO World Heritage Site in 1987 and one of the New Seven Wonders of the World in 2007, it remains a powerful and enduring symbol of Chinese civilization, strength, and perseverance.",
         "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm7mEdH29QIXow936glKByouo6ZloDvoIbtg&s",
-        "gallery": [
-            {
-                "img1": "https://images.unsplash.com/photo-1608037521244-f1c6c7635194?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8dGhlJTIwZ3JlYXQlMjB3YWxsJTIwb2YlMjBjaGluYXxlbnwwfHwwfHx8MA%3D%3D"
-            },
-            {
-                "img2": "https://images.unsplash.com/photo-1711730751207-4273bdf245d3?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8dGhlJTIwZ3JlYXQlMjB3YWxsJTIwb2YlMjBjaGluYXxlbnwwfHwwfHx8MA%3D%3D"
-            },
-            {
-                "img3": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD7TNZE4rIjCP9kf3rFXoykMtbXohN_NS9oY2UKOozOg&s"
-            }
-        ],
-        "category": "popular"
+        "gallery": {
+            "img1": "https://images.unsplash.com/photo-1608037521244-f1c6c7635194?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8dGhlJTIwZ3JlYXQlMjB3YWxsJTIwb2YlMjBjaGluYXxlbnwwfHwwfHx8MA%3D%3D",
+            "img2": "https://images.unsplash.com/photo-1711730751207-4273bdf245d3?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8dGhlJTIwZ3JlYXQlMjB3YWxsJTIwb2YlMjBjaGluYXxlbnwwfHwwfHx8MA%3D%3D",
+            "img3": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSD7TNZE4rIjCP9kf3rFXoykMtbXohN_NS9oY2UKOozOg&s"
+        }
     },
     {
         "id": 3,
@@ -55,18 +41,11 @@
         "rating": 4.9,
         "description": "The Taj Mahal is an immortal monument to love, standing in breathtaking white marble splendor on the southern banks of the Yamuna River in Agra, India. Commissioned in 1632 by Mughal Emperor Shah Jahan as an eternal resting place for his beloved wife Mumtaz Mahal, who died during childbirth, it took over 20,000 skilled artisans, calligraphers, stonecutters, and laborers from across the empire and beyond — including from Persia, Central Asia, and Europe — more than 15 years to complete. The structure seamlessly blends Persian, Islamic, Ottoman, and Indian architectural styles, featuring a central dome rising 73 meters, four flanking minarets, intricate pietra dura inlay work with precious and semi-precious stones, and a grand reflecting pool that mirrors the mausoleum at sunrise and sunset. Shah Jahan himself was later imprisoned by his own son Aurangzeb and is said to have spent his final years gazing at the Taj from a window of Agra Fort. The complex also includes a mosque, a guest house, and ornamental gardens. Declared a UNESCO World Heritage Site in 1983 and one of the New Seven Wonders of the World in 2007, the Taj Mahal draws millions of visitors each year and is universally celebrated as one of humanity's greatest artistic achievements.",
         "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFsg2MfNG3ovOmf2cE9G4nx6dCQrwdPpT9Kw&s",
-        "gallery": [
-            {
-                "img1": "https://images.unsplash.com/photo-1564507592333-c60657eea523?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8dGFqJTIwbWFoYWx8ZW58MHx8MHx8fDA%3D"
-            },
-            {
-                "img2": "https://images.unsplash.com/photo-1598324789736-4861f89564a0?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fHRhaiUyMG1haGFsfGVufDB8fDB8fHww"
-            },
-            {
-                "img3": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTACTraaMldt1s34622_1GHD_4YzESepuGrdfL8gM95Bg&s"
-            }
-        ],
-        "category": "popular"
+        "gallery": {
+            "img1": "https://images.unsplash.com/photo-1564507592333-c60657eea523?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8dGFqJTIwbWFoYWx8ZW58MHx8MHx8fDA%3D",
+            "img2": "https://images.unsplash.com/photo-1598324789736-4861f89564a0?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fHRhaiUyMG1haGFsfGVufDB8fDB8fHww",
+            "img3": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTACTraaMldt1s34622_1GHD_4YzESepuGrdfL8gM95Bg&s"
+        }
     },
     {
         "id": 4,
@@ -78,18 +57,11 @@
         "rating": 4.8,
         "description": "The Colosseum is an ancient elliptical amphitheater standing at the heart of Rome, and the largest ever built in the Roman Empire. Construction began under Emperor Vespasian around 70–72 AD and was completed by his son Titus in 80 AD, with further modifications added by Emperor Domitian. Capable of holding between 50,000 and 80,000 spectators, the arena hosted grand spectacles including gladiatorial contests, animal hunts involving exotic beasts from across the empire, mock naval battles, public executions, and theatrical performances. Its sophisticated design featured a retractable awning called the velarium, an underground network of tunnels and cages called the hypogeum, and a tiered seating arrangement that segregated audiences by social class. The Colosseum fell into disuse after the fall of the Western Roman Empire and was damaged by earthquakes and stone robbers over the centuries, yet approximately two-thirds of the original structure survives. Today it is Italy's most visited tourist attraction and an enduring symbol of Imperial Rome's power and ambition. It was designated a UNESCO World Heritage Site in 1980 and named one of the New Seven Wonders of the World in 2007.",
         "image": "https://images.unsplash.com/photo-1724608993265-82690cc501cd?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8dGhlJTIwY29sb3NzZXVtfGVufDB8fDB8fHww",
-        "gallery": [
-            {
-                "img1": "https://plus.unsplash.com/premium_photo-1661962723801-1015e61ec340?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8Y29saXNldW18ZW58MHx8MHx8fDA%3D"
-            },
-            {
-                "img2": "https://www.howeandrusling.com/wp-content/uploads/2023/08/zach-dyson-dv8cvBlQcJI-unsplash-scaled.jpg"
-            },
-            {
-                "img3": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqWBaPYGd93tlSVVoYHpkhIC_V6Zwm5VqX8ufIVdCwnQ&s"
-            }
-        ],
-        "category": "popular"
+        "gallery": {
+            "img1": "https://plus.unsplash.com/premium_photo-1661962723801-1015e61ec340?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8Y29saXNldW18ZW58MHx8MHx8fDA%3D",
+            "img2": "https://www.howeandrusling.com/wp-content/uploads/2023/08/zach-dyson-dv8cvBlQcJI-unsplash-scaled.jpg",
+            "img3": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqWBaPYGd93tlSVVoYHpkhIC_V6Zwm5VqX8ufIVdCwnQ&s"
+        }
     },
     {
         "id": 5,
@@ -101,18 +73,11 @@
         "rating": 4.9,
         "description": "Machu Picchu is the most iconic and mysterious symbol of the Inca Empire, perched dramatically at 2,430 meters above sea level on a narrow ridge between two towering Andean peaks in southern Peru. Built around 1450 AD under the reign of Emperor Pachacuti, the site served as a royal estate and sacred religious retreat, featuring an extraordinary complex of temples, palaces, agricultural terraces, and an advanced water drainage system — all constructed without the use of mortar, wheels, or iron tools. The massive stone blocks were shaped so precisely that they fit together perfectly without any binding material, a technique that has enabled the structures to withstand centuries of earthquakes. Abandoned less than a century after its construction, likely due to a smallpox epidemic and the chaos of the Spanish conquest, it was never discovered by the conquistadors and remained largely unknown to the outside world until American historian Hiram Bingham brought it to international attention in 1911. The surrounding landscape of cloud forests, mountain peaks, and the winding Urubamba River far below adds to the site's ethereal and spiritual atmosphere. Declared a UNESCO World Heritage Site in 1983 and one of the New Seven Wonders of the World in 2007, Machu Picchu remains one of the most awe-inspiring archaeological destinations on the planet.",
         "image": "https://images.unsplash.com/photo-1664515891137-19f371eb9f05?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-        "gallery": [
-            {
-                "img1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPSr2IsrjSlD4i9H44f6NyzZJs54mgEkeGlA&s"
-            },
-            {
-                "img2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj2-0out3Ge2nERXHDKCToqusKgVS1S4ezwQ&s"
-            },
-            {
-                "img3": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaGsivzX18Sfq9xCLz25aaL0pX3dFb0l238k49TWG_Pg&s"
-            }
-        ],
-        "category": "popular"
+        "gallery": {
+            "img1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPSr2IsrjSlD4i9H44f6NyzZJs54mgEkeGlA&s",
+            "img2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj2-0out3Ge2nERXHDKCToqusKgVS1S4ezwQ&s",
+            "img3": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaGsivzX18Sfq9xCLz25aaL0pX3dFb0l238k49TWG_Pg&s"
+        }
     },
     {
         "id": 6,
@@ -124,18 +89,11 @@
         "rating": 4.8,
         "description": "The Burj Khalifa is the tallest building in the world, soaring an extraordinary 828 meters into the sky above Downtown Dubai in the United Arab Emirates. Designed by the renowned architectural firm Skidmore, Owings & Merrill under lead architect Adrian Smith, and developed by Emaar Properties, the tower broke numerous world records upon its inauguration on January 4, 2010. Inspired by the geometrical patterns of Islamic architecture and the form of a desert flower native to the region, the building tapers elegantly as it rises, with a Y-shaped floor plan that maximizes views of the Arabian Gulf and the desert. The Burj Khalifa houses luxury residential apartments, the prestigious Armani Hotel, corporate offices, a fitness club, pools, and the world-famous At the Top observation decks on floors 124, 125, and 148, offering staggering 360-degree panoramas. Construction required over 12,000 workers on site daily at peak and used 330,000 cubic meters of concrete. The tower is the centerpiece of Downtown Dubai, surrounded by the Dubai Fountain — the world's largest choreographed fountain — the Dubai Mall, and an artificial lake. It stands not just as an architectural marvel but as the ultimate symbol of Dubai's transformation from a desert outpost to a global metropolis.",
         "image": "https://images.unsplash.com/photo-1701176224708-7ab81bbf71e2?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8YnVyaiUyMGtoYWxpZmElMjB3YWxscGFwZXJ8ZW58MHx8MHx8fDA%3D",
-        "gallery": [
-            {
-                "img1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn3_wVVw68FTyYpWViD7QQ4Gp1uhUDX4fqww&s"
-            },
-            {
-                "img2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2bq3P6zJYOaNKEpOLGfdwwp_Npfenz9dxww&s"
-            },
-            {
-                "img3": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6LPvf9FzG1Ok0gddmAWrJV2u5omClfoNHvQ&s"
-            }
-        ],
-        "category": "popular"
+        "gallery": {
+            "img1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn3_wVVw68FTyYpWViD7QQ4Gp1uhUDX4fqww&s",
+            "img2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2bq3P6zJYOaNKEpOLGfdwwp_Npfenz9dxww&s",
+            "img3": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6LPvf9FzG1Ok0gddmAWrJV2u5omClfoNHvQ&s"
+        }
     },
     {
         "id": 7,
@@ -147,18 +105,11 @@
         "rating": 4.9,
         "description": "The Pyramids of Giza are among the oldest, largest, and most mysterious monuments ever created by human hands, rising from the desert plateau on the west bank of the Nile on the outskirts of Cairo. Built during the Fourth Dynasty of the Egyptian Old Kingdom around 2560 BC, the complex consists of the Great Pyramid of Khufu — the largest of the three and one of the Seven Wonders of the Ancient World — along with the pyramids of Khafre and Menkaure, the Great Sphinx, smaller satellite pyramids, worker villages, and mortuary temples. The Great Pyramid originally stood 146.5 meters tall and was the tallest man-made structure in the world for over 3,800 years. It is estimated to have been built using over 2.3 million stone blocks, each weighing between 2.5 and 15 tons, though how exactly these were transported and placed without modern machinery remains one of history's greatest debates. These monuments served as royal tombs and spiritual passageways to ensure the pharaohs' safe journey into the afterlife, reflecting the ancient Egyptians' profound beliefs about death and immortality. The nearby Great Sphinx, with the body of a lion and the head of a pharaoh, stands guard over the complex and is believed to represent Khafre. Designated a UNESCO World Heritage Site, the Pyramids of Giza remain the only surviving wonder of the ancient world and one of humanity's most extraordinary legacies.",
         "image": "https://images.unsplash.com/photo-1705492074909-67fda36787d2?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cHlyYW1pZHMlMjBvZiUyMGdpemF8ZW58MHx8MHx8fDA%3D",
-        "gallery": [
-            {
-                "img1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhqlq5qIlGFysSKPEP1uxvBT3n1oMQiqACEA&s"
-            },
-            {
-                "img2": "https://img.freepik.com/premium-photo/great-pyramid-giza-sunset-camels-resting-near-pyramid-khafre-giza-egypt_759575-941.jpg?semt=ais_hybrid&w=740&q=80"
-            },
-            {
-                "img3": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq17dzhi2vxDF0tsttfcnP-yZfWnfQcHNgAg&s"
-            }
-        ],
-        "category": "popular"
+        "gallery": {
+            "img1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhqlq5qIlGFysSKPEP1uxvBT3n1oMQiqACEA&s",
+            "img2": "https://img.freepik.com/premium-photo/great-pyramid-giza-sunset-camels-resting-near-pyramid-khafre-giza-egypt_759575-941.jpg?semt=ais_hybrid&w=740&q=80",
+            "img3": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq17dzhi2vxDF0tsttfcnP-yZfWnfQcHNgAg&s"
+        }
     },
     {
         "id": 8,
@@ -170,18 +121,11 @@
         "rating": 4.8,
         "description": "Neuschwanstein Castle is a fairy-tale 19th-century palace perched dramatically on a rugged hilltop above the village of Hohenschwangau in the Bavarian Alps of southwestern Germany. Commissioned by the reclusive and deeply idealistic King Ludwig II of Bavaria in 1869, the castle was envisioned as a personal sanctuary and a homage to the heroic operas of his idol Richard Wagner, with rooms lavishly decorated with scenes from Wagner's myths and legends. Built in the Romanesque Revival style by theatrical set designer Christian Jank and architect Eduard Riedel, the castle was never intended for royal court life but as a private retreat from the pressures of ruling. Tragically, Ludwig died under mysterious circumstances in 1886, just six weeks after being declared insane and deposed, and the castle had barely been completed. It opened to the public just seven weeks after his death. Despite its unfinished interior, Neuschwanstein's towers, turrets, and breathtaking mountain setting made it one of the most photographed buildings in the world and the primary inspiration for Walt Disney's Sleeping Beauty Castle and the iconic Disneyland logo. Today it draws over 1.4 million visitors each year, standing as a timeless symbol of romantic idealism, royal eccentricity, and architectural fantasy.",
         "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDY5lKP7ll3hF5Iz-CTJAL4UAUht22EMp4yQ&s",
-        "gallery": [
-            {
-                "img1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkMKz2fkZzIHs68JbcJg0Yw2JmTQLOnCa3mQ&s"
-            },
-            {
-                "img2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRLmIIp-bQQPHeUIYQ8uxHSYEuL85rAAfKBIdlNNL5Wg&s"
-            },
-            {
-                "img3": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ49euiNjwyEC7FEWEHTS9Yw3Taj6ANzVR4F2-1KFHA9Q&s"
-            }
-        ],
-        "category": "popular"
+        "gallery": {
+            "img1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkMKz2fkZzIHs68JbcJg0Yw2JmTQLOnCa3mQ&s",
+            "img2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRLmIIp-bQQPHeUIYQ8uxHSYEuL85rAAfKBIdlNNL5Wg&s",
+            "img3": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ49euiNjwyEC7FEWEHTS9Yw3Taj6ANzVR4F2-1KFHA9Q&s"
+        }
     },
     {
         "id": 9,
@@ -193,18 +137,11 @@
         "rating": 4.7,
         "description": "The Sydney Opera House is one of the 20th century's most distinctive, celebrated, and instantly recognizable buildings, sitting majestically on Bennelong Point in Sydney Harbour, framed by the iconic Harbour Bridge and the sparkling waters of the bay. Designed by the visionary Danish architect Jørn Utzon, who won an international design competition in 1957 with his revolutionary concept, the building's iconic sail-like roof shells were considered so structurally complex and ambitious that engineers spent years developing the mathematics required to realize the design. Construction began in 1959 and stretched over 14 years — far beyond the original estimates — before Queen Elizabeth II officially inaugurated it on October 20, 1973. Utzon himself never saw the completed building, having resigned in 1966 following disputes over design changes and funding. The complex houses multiple performance venues, including the Concert Hall and the Opera Theatre, and is one of the busiest performing arts centers in the world, hosting over 1,500 performances and attended by approximately 1.2 million people annually. Beyond performances, it operates as a major tourism destination attracting over 8 million visitors per year. Inscribed as a UNESCO World Heritage Site in 2007, it is widely regarded as one of the greatest works of architecture of the modern era and an enduring symbol of Australia's cultural identity.",
         "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRJArg2f87XIwCo6MrmiWFYxMf3_bvjf10hw&s",
-        "gallery": [
-            {
-                "img1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTukwwguWDQPlwgnUIMw3ROX7kc9odSI9ZeTQ&s"
-            },
-            {
-                "img2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLllGVDD-isfRO_oxdInVKq8mEhH8CYZGVkqWN20xnTA&s"
-            },
-            {
-                "img3": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9IubQv96S-elY0Lhv2o7WFfvXqY4a3Jl6aQ&s"
-            }
-        ],
-        "category": "popular"
+        "gallery": {
+            "img1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTukwwguWDQPlwgnUIMw3ROX7kc9odSI9ZeTQ&s",
+            "img2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLllGVDD-isfRO_oxdInVKq8mEhH8CYZGVkqWN20xnTA&s",
+            "img3": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9IubQv96S-elY0Lhv2o7WFfvXqY4a3Jl6aQ&s"
+        }
     },
     {
         "id": 10,
@@ -216,18 +153,11 @@
         "rating": 4.7,
         "description": "Lahore Fort, locally known as Shahi Qila (Royal Fort), is a magnificent citadel complex at the northwestern corner of the Walled City of Lahore, standing as one of the finest examples of Mughal imperial architecture in the world. The site has been occupied since antiquity, but the current structure was substantially built and expanded by a succession of Mughal emperors over more than a century, from Akbar in the 1560s through Shah Jahan and Aurangzeb in the 17th century, with each ruler leaving his own architectural imprint. The fort complex spans over 20 hectares and contains 21 notable monuments, including the breathtaking Sheesh Mahal (Palace of Mirrors), whose walls and ceilings are encrusted with thousands of tiny convex mirrors that create a dazzling chandelier-like effect when candlelit; the Naulakha Pavilion; the Moti Masjid (Pearl Mosque); the Diwan-e-Aam (Hall of Public Audience); and the grand Alamgiri Gate, which faces the Badshahi Mosque. During the Sikh Empire the fort served as the court of Maharaja Ranjit Singh, and it later fell under British colonial administration. Alongside the nearby Shalimar Gardens, Lahore Fort was inscribed as a UNESCO World Heritage Site in 1981, recognizing it as an outstanding testament to the grandeur and sophistication of the Mughal civilization.",
         "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_E-zF26EV4hZYvSvXxNZtBjCwpUXiletZyJyZkyh_yg&s",
-        "gallery": [
-            {
-                "img1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz3jlQYs7entwlLFot3Wzz-eF5YfGxX9D4lw&s"
-            },
-            {
-                "img2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdiYy4PzGLvpAYWuIFfKLCAffmOtj8bDDwajFDWvo7tA&s"
-            },
-            {
-                "img3": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3KGmeiedd8i-wNI7CCW1bDJ6U8mM3M-rAcMPojY2bpw&s"
-            }
-        ],
-        "category": "popular"
+        "gallery": {
+            "img1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz3jlQYs7entwlLFot3Wzz-eF5YfGxX9D4lw&s",
+            "img2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdiYy4PzGLvpAYWuIFfKLCAffmOtj8bDDwajFDWvo7tA&s",
+            "img3": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3KGmeiedd8i-wNI7CCW1bDJ6U8mM3M-rAcMPojY2bpw&s"
+        }
     },
     {
         "id": 11,
@@ -239,18 +169,11 @@
         "rating": 4.8,
         "description": "The Badshahi Mosque, meaning 'Royal Mosque', is one of the largest, most magnificent, and most iconic mosques in the world, located adjacent to Lahore Fort in the heart of the historic Walled City of Lahore. Commissioned by the last great Mughal Emperor Aurangzeb and completed in 1673, it was built in just two years and stands as the crowning jewel of Mughal religious architecture. The mosque's exterior is constructed of deep red Lahori brick and white marble, with its vast courtyard — measuring 157 by 152 meters — capable of accommodating up to 100,000 worshippers for open-air prayers, while the main prayer hall holds an additional 10,000. Its three white marble bulbous domes and four soaring 62-meter minarets dominate the Lahore skyline and are visible from miles away. The interior is adorned with intricate frescoes, marble tracery, and delicate stone carving. During the turbulent post-Mughal era, the mosque was converted into a stable and gunpowder magazine by the Sikh Empire under Maharaja Ranjit Singh, and later used as a military garrison by the British, before being fully restored and returned to its religious role. Today it is one of Pakistan's most cherished national symbols and a major cultural and pilgrimage site visited by hundreds of thousands each year.",
         "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRujCGip9F8uVIsTGf8MwtXJTSuANWBj2PvRg&s",
-        "gallery": [
-            {
-                "img1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTsDlhU4P6xo0s8S3WlLBAkFeknQoY-SR8zg&s"
-            },
-            {
-                "img2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSZuzukHwQHLImmA8hVIxNCna37LZa0CJGfhLqffOadw&s"
-            },
-            {
-                "img3": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7hcguH5c9CCpajYBZwsviN0L2NbKO_8xoIg&s"
-            }
-        ],
-        "category": "popular"
+        "gallery": {
+            "img1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTsDlhU4P6xo0s8S3WlLBAkFeknQoY-SR8zg&s",
+            "img2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSZuzukHwQHLImmA8hVIxNCna37LZa0CJGfhLqffOadw&s",
+            "img3": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7hcguH5c9CCpajYBZwsviN0L2NbKO_8xoIg&s"
+        }
     },
     {
         "id": 12,
@@ -262,18 +185,11 @@
         "rating": 4.8,
         "description": "The Faisal Mosque is Pakistan's national mosque and one of the largest mosques in the world, occupying a stunning setting at the foot of the Margalla Hills in Islamabad, the country's modern capital. Named after the late Saudi King Faisal bin Abdulaziz, who championed and largely funded its construction as a gift to the people of Pakistan, the mosque was designed by renowned Turkish architect Vedat Dalokay following an international competition in 1969, and was completed in 1986. Its revolutionary design breaks entirely from the traditional Persian or Mughal domed mosque, instead featuring an enormous desert tent-shaped main prayer hall inspired by Bedouin tents, flanked by four slender and striking 88-meter concrete minarets that resemble rocket-like spires. The absence of a traditional dome was deeply controversial at the time but has since been universally acclaimed as a bold and brilliant fusion of contemporary modernism with Islamic geometric principles. The mosque can accommodate over 300,000 worshippers across its main hall, porticos, and sprawling marble courtyard. It also houses an Islamic research center, a library, and a museum. For a period in the 1980s and 1990s it was the largest mosque in the world. Set against the lush green hills of Islamabad, it is one of Pakistan's most visited and photographed landmarks and a profound symbol of the nation's Islamic identity and architectural ambition.",
         "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVi8-RU19OiFehqFOYL3r4dPuY5BqwxdzA2g&s",
-        "gallery": [
-            {
-                "img1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIwu9_AQn51zbBS9Pe4sd3oOVki0bfnjvgdw&s"
-            },
-            {
-                "img2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg6NYSQQ6zkYnmNbwZbaeKMvdCpNnHFaQamg&s"
-            },
-            {
-                "img3": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2sDodNrMDRaL7fTQRcfuV4zYkdONPpPWw_m8l-lrwDg&s"
-            }
-        ],
-        "category": "popular"
+        "gallery": {
+            "img1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIwu9_AQn51zbBS9Pe4sd3oOVki0bfnjvgdw&s",
+            "img2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg6NYSQQ6zkYnmNbwZbaeKMvdCpNnHFaQamg&s",
+            "img3": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2sDodNrMDRaL7fTQRcfuV4zYkdONPpPWw_m8l-lrwDg&s"
+        }
     },
     {
         "id": 13,
@@ -285,18 +201,11 @@
         "rating": 4.9,
         "description": "Hunza Valley is one of the most breathtakingly beautiful mountain valleys on Earth, cradled deep in the Karakoram Range of northern Pakistan at altitudes ranging from 2,400 to over 4,700 meters. Surrounded by some of the world's highest peaks — including Rakaposhi, Ultar Sar, and the distant Karakoram giants — the valley has long captured the imagination of explorers, mountaineers, and travelers from across the globe. Historically, Hunza was an independent princely state ruled by a hereditary ruler known as the Mir, and its strategic location along the ancient Silk Road made it a vital crossroads for trade, culture, and ideas between China, Central Asia, and South Asia. The state maintained its semi-autonomous identity until 1974 when it was formally merged into Pakistan. The valley is celebrated for its stunning turquoise Attabad Lake, formed in 2010 after a catastrophic landslide dammed the Hunza River; the ancient Baltit Fort perched above the main settlement of Karimabad; and the equally historic Altit Fort, one of the oldest in the region. Every spring the valley bursts into a glorious palette of pink and white as thousands of cherry, apricot, and peach trees blossom simultaneously against the backdrop of snow-capped peaks. Hunza is also internationally noted for the remarkable longevity and health of its people, once drawing global scientific interest. With the Karakoram Highway — one of the world's highest paved roads — passing through it, Hunza Valley today is Pakistan's premier ecotourism destination.",
         "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGph3DvH5uY67xCIx8PHNcZLajfXcO4uWV_xE4gDfjTg&s",
-        "gallery": [
-            {
-                "img1": "https://www.pakvoyager.com/uploads/0000/18/2022/02/10/attaabad-lake-jet-ski.jpg"
-            },
-            {
-                "img2": "https://homelovelifestyle.com/wp-content/uploads/2019/05/85ae3052-daba-4732-ac90-803dcc8475ca.gif"
-            },
-            {
-                "img3": "https://media.istockphoto.com/id/1257165228/photo/northern-areas-of-pakistan.jpg?s=612x612&w=0&k=20&c=C3fBveJN52q5dony8exIrJR3B9sVrfujrdsCI_cxq-4="
-            }
-        ],
-        "category": "popular"
+        "gallery": {
+            "img1": "https://www.pakvoyager.com/uploads/0000/18/2022/02/10/attaabad-lake-jet-ski.jpg",
+            "img2": "https://homelovelifestyle.com/wp-content/uploads/2019/05/85ae3052-daba-4732-ac90-803dcc8475ca.gif",
+            "img3": "https://media.istockphoto.com/id/1257165228/photo/northern-areas-of-pakistan.jpg?s=612x612&w=0&k=20&c=C3fBveJN52q5dony8exIrJR3B9sVrfujrdsCI_cxq-4="
+        }
     },
     {
         "id": 14,
@@ -308,18 +217,11 @@
         "rating": 4.7,
         "description": "The Shah Jahan Mosque in Thatta, Sindh, is one of the most remarkable and exquisite examples of Mughal architecture in South Asia, and one of Pakistan's most treasured historical monuments. Built between 1644 and 1647 by the order of Mughal Emperor Shah Jahan as a gesture of imperial gratitude to the people of Sindh, who had sheltered and supported him during his years of rebellion against his father Emperor Jahangir, the mosque stands as a lasting monument to royal patronage and spiritual devotion. The mosque's design is celebrated above all else for two extraordinary features: its acoustic engineering and its tilework. The structure is crowned by an ensemble of 93 domes of varying sizes — the largest concentration of domes on any mosque in the Indian subcontinent — engineered with such precision that a whisper spoken softly at one corner of the main dome can be heard with perfect clarity at the farthest end, a remarkable feat of pre-modern acoustical architecture. Every surface of the mosque is adorned with stunning blue, white, and turquoise glazed ceramic tile work in intricate geometric and floral patterns, a tradition rooted in Central Asian and Persian craftsmanship. The tiles, many sourced from Multan, glow brilliantly in the sun and change in hue with the shifting light of day. Set in the historic city of Thatta — once the capital of lower Sindh and a major center of learning, trade, and culture — the mosque is part of the Historic Monuments at Makli, Thatta, inscribed as a UNESCO World Heritage Site in 1981.",
         "image": "https://i.pinimg.com/474x/bc/fd/52/bcfd5251a600e02fa1a5eb85c84b42e7.jpg",
-        "gallery": [
-            {
-                "img1": "https://yahyaamjad.com/wp-content/uploads/2021/07/Shah-Jahan-Mosque-Thatta-3-1.jpg"
-            },
-            {
-                "img2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJHiwI8hu0Ih5aBAoHz6EVaeOyqQix3o_SZw&s"
-            },
-            {
-                "img3": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZfamTGlDIPtBXczc6WGWlETx5YwgwUtXLUYxdsLpq_Q&s"
-            }
-        ],
-        "category": "popular"
+        "gallery": {
+            "img1": "https://yahyaamjad.com/wp-content/uploads/2021/07/Shah-Jahan-Mosque-Thatta-3-1.jpg",
+            "img2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJHiwI8hu0Ih5aBAoHz6EVaeOyqQix3o_SZw&s",
+            "img3": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZfamTGlDIPtBXczc6WGWlETx5YwgwUtXLUYxdsLpq_Q&s"
+        }
     },
     {
         "id": 15,
@@ -331,18 +233,11 @@
         "rating": 4.9,
         "description": "Petra is one of the world's most extraordinary archaeological sites and Jordan's greatest treasure — an ancient city carved with breathtaking artistry directly into the rose-red sandstone cliffs of the Arabah desert in southern Jordan, earning it the legendary nickname 'The Rose City'. Founded by the Nabataean Arabs, a nomadic people who settled the region around the 4th century BC, Petra grew into the thriving capital of the Nabataean Kingdom and one of the most important trading hubs of the ancient world, sitting at the intersection of caravan routes connecting Arabia, Egypt, the Mediterranean, and the Silk Road. At its height around the 1st century BC, Petra was a cosmopolitan city of perhaps 30,000 inhabitants, renowned for its sophisticated water engineering systems of dams, cisterns, and aqueducts that sustained life in the harsh desert. The city is entered through the Siq, a dramatic 1.2-kilometer-long narrow gorge flanked by towering canyon walls that suddenly opens to reveal Petra's most iconic structure — Al-Khazneh, 'The Treasury' — a 40-meter-tall masterpiece of rock-cut Hellenistic facade. Beyond it lie hundreds of tombs, temples, colonnaded streets, a Roman-style theater, and the vast monastery Ad-Deir. The Nabataean kingdom was eventually absorbed into the Roman Empire in 106 AD, and after a devastating earthquake in 363 AD the city gradually fell into decline and obscurity. It was rediscovered for the Western world by Swiss explorer Johann Burckhardt in 1812. Petra was declared a UNESCO World Heritage Site in 1985 and voted one of the New Seven Wonders of the World in 2007.",
         "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5cGwvNBDFVQvHVEtdRiywRvVYkJLB3UEBSw&s",
-        "gallery": [
-            {
-                "img1": "https://cdn.britannica.com/55/189755-050-73328263/Qasr-al-Bint-Temple-of-Dusares-Petra-facade.jpg"
-            },
-            {
-                "img2": "https://static.saltinourhair.com/wp-content/uploads/2024/01/21195935/petra-jordan-11.jpg"
-            },
-            {
-                "img3": "https://thenextcrossing.com/wp-content/uploads/2019/11/Jordan-0890.jpg"
-            }
-        ],
-        "category": "popular"
+        "gallery": {
+            "img1": "https://cdn.britannica.com/55/189755-050-73328263/Qasr-al-Bint-Temple-of-Dusares-Petra-facade.jpg",
+            "img2": "https://static.saltinourhair.com/wp-content/uploads/2024/01/21195935/petra-jordan-11.jpg",
+            "img3": "https://thenextcrossing.com/wp-content/uploads/2019/11/Jordan-0890.jpg"
+        }
     },
     {
         "id": 16,
@@ -354,18 +249,11 @@
         "rating": 4.8,
         "description": "Mount Fuji is Japan's highest and most revered peak, an almost perfectly symmetrical stratovolcano rising to 3,776 meters above sea level on Honshu Island, approximately 100 kilometers southwest of Tokyo. Formed by layers of volcanic eruptions over hundreds of thousands of years, it last erupted in 1707–1708 in what is known as the Hōei eruption, which deposited ash across the Kantō plain. Although technically still classified as active, it has been dormant for over three centuries. Mount Fuji has been a sacred site in Shinto and Buddhist traditions for centuries, revered as a kami (divine spirit) dwelling place, and climbing it has long been considered a religious pilgrimage. The first recorded ascent was made by a monk named En no Gyōja in 663 AD, and the tradition of climbing the mountain to pray at the summit shrine continues to this day, with around 200,000 people making the ascent during the official July–September climbing season. Its iconic snow-capped silhouette reflected in the stillness of the Fuji Five Lakes has served as one of the most enduring motifs in Japanese art, most famously in Katsushika Hokusai's Thirty-six Views of Mount Fuji series from the 1830s. The mountain and its surrounding cultural landscape were designated a UNESCO World Cultural Heritage Site in 2013, recognizing its profound influence on Japanese art, religion, and national identity. On a clear day, its cone is visible from Tokyo, making it a beloved distant presence in millions of daily lives.",
         "image": "https://thumbs.dreamstime.com/b/ultra-realistic-high-resolution-landscape-photograph-mount-fuji-japan-most-iconic-peak-under-vibrant-sky-ultra-374556034.jpg",
-        "gallery": [
-            {
-                "img1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR45kQS3-fzlVR8SEb-AydUB06I2cVVmehIsg&s"
-            },
-            {
-                "img2": "https://images.pexels.com/photos/30961538/pexels-photo-30961538.jpeg"
-            },
-            {
-                "img3": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTo7atTm-FAsycpx2I-CFiH57RqKLXg0pMzHOhqPf1zQ&s"
-            }
-        ],
-        "category": "popular"
+        "gallery": {
+            "img1": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR45kQS3-fzlVR8SEb-AydUB06I2cVVmehIsg&s",
+            "img2": "https://images.pexels.com/photos/30961538/pexels-photo-30961538.jpeg",
+            "img3": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTo7atTm-FAsycpx2I-CFiH57RqKLXg0pMzHOhqPf1zQ&s"
+        }
     },
     {
         "id": 17,
@@ -377,17 +265,10 @@
         "rating": 4.7,
         "description": "The Tower of London is one of the world's most famous and historically rich fortified complexes, standing on the north bank of the River Thames in central London. Its history stretches nearly a thousand years, beginning with the construction of the White Tower — its oldest and most iconic keep — ordered by William the Conqueror in 1078 following his conquest of England, as a powerful symbol of Norman authority and military might. Over the following centuries, successive English monarchs expanded the complex into a vast concentric castle with multiple towers, walls, and a moat, serving at various times as a royal palace, the country's primary state prison, an armory, a mint producing the nation's coinage, a royal menagerie housing lions and bears, and even an astronomical observatory. Its dungeons and towers witnessed some of the most dramatic and dark episodes in English history — among those imprisoned and executed within its walls were queens Anne Boleyn and Catherine Howard, two of Henry VIII's wives, as well as Lady Jane Grey and Sir Walter Raleigh. The block on Tower Green where royal executions were carried out remains a somber point of reflection for visitors today. The Tower is home to the spectacular Crown Jewels of the United Kingdom, including the Imperial State Crown, the Sovereign's Orb, and the famous Koh-i-Noor diamond, displayed in the Jewel House and guarded around the clock. The Tower is protected by the ceremonial Yeoman Warders, popularly known as Beefeaters, who have guarded it since the 15th century and serve as its guides and storytellers. Inscribed as a UNESCO World Heritage Site in 1988, the Tower of London remains one of Britain's most visited and historically significant landmarks, drawing over 2.5 million visitors each year.",
         "image": "https://tothotornot.com/wp-content/uploads/2020/02/Tower-of-London-6-764x1200.png",
-        "gallery": [
-            {
-                "img1": "https://cdn.mos.cms.futurecdn.net/6d4cGxrZomXPyZVdpq8hdV-1000-80.jpg"
-            },
-            {
-                "img2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJ009zmSUIVKjOVq84XBgHCDq-teBPbNd16Q&s"
-            },
-            {
-                "img2": "https://tothotornot.com/wp-content/uploads/2020/02/Tower-of-London-6-764x1200.png"
-            }
-        ],
-        "category": "popular"
+        "gallery": {
+            "img1": "https://cdn.mos.cms.futurecdn.net/6d4cGxrZomXPyZVdpq8hdV-1000-80.jpg",
+            "img2": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJ009zmSUIVKjOVq84XBgHCDq-teBPbNd16Q&s",
+            "img3": "https://tothotornot.com/wp-content/uploads/2020/02/Tower-of-London-6-764x1200.png"
+        }
     }
 ]
